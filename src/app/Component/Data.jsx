@@ -256,7 +256,7 @@ const EducationData = [
     name: "B.Tech",
     course: "Computer Science and Engineering",
     marks: "8.13 CGPA",
-    duration: "2023 - 2026",
+    duration: "2020 - 2024",
   },
   {
     id: 2,

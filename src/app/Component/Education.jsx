@@ -15,7 +15,9 @@ const Education = () => {
           transition={{ duration: 0.6 }}
           className="mb-16"
         >
-          <h4 className="text-primary tracking-[0.3em] uppercase mb-2">Qualifications</h4>
+          <h4 className="text-primary tracking-[0.3em] uppercase mb-2">
+            Qualifications
+          </h4>
           <h2 className="text-4xl md:text-5xl font-bold">My Education</h2>
           <div className="h-1 w-20 bg-primary mx-auto mt-4 rounded-full"></div>
         </motion.div>
@@ -45,8 +47,10 @@ const Education = () => {
                 <h3 className="text-xl font-bold text-white mb-1">
                   {item.name} in {item.course}
                 </h3>
-                <p className="text-primary font-medium text-sm mb-4">{item.college}</p>
-                
+                <p className="text-primary font-medium text-sm mb-4">
+                  {item.college}
+                </p>
+
                 <div className="flex flex-col gap-2 items-center">
                   <span className="px-4 py-1 rounded-full bg-white/5 text-light text-xs font-bold border border-white/10">
                     {item.duration}

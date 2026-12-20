@@ -3,7 +3,7 @@ const HomeData = {
   About:
     "A React Native Developer with over 2 years of experience building scalable, production-ready mobile applications for both Android and iOS. I specialize in advanced features such as payment integrations (Google Pay & Apple Pay), push notifications, and secure authentication systems (Google/Apple Sign-In). I focus on writing clean, scalable code and delivering high-performance applications.",
   position: "React Native Developer (Android & iOS)",
-  resume: "/resume.pdf",
+  resume: "/new-resume.pdf",
   github: "https://github.com/ErJahangir",
   linkedIn: "https://www.linkedin.com/in/jahangircse786",
   email: "jahangiralamnke786@gmail.com",
@@ -179,6 +179,7 @@ const ProjectData = [
   {
     id: 1,
     Name: "Stamba",
+    category: "Mobile",
     skills: [
       "React Native",
       "JavaScript",
@@ -194,6 +195,7 @@ const ProjectData = [
   {
     id: 2,
     Name: "Weather Web App",
+    category: "Web",
     skills: [
       "Tailwind Css",
       "Next JS",
@@ -210,6 +212,7 @@ const ProjectData = [
   {
     id: 3,
     Name: "Todo List Redux",
+    category: "Web",
     skills: [
       "Tailwind Css",
       "Next JS",
@@ -226,6 +229,7 @@ const ProjectData = [
   {
     id: 4,
     Name: "Grochouse Mobile App",
+    category: "Mobile",
     skills: [
       "React Native",
       "React Navigation",
@@ -240,6 +244,7 @@ const ProjectData = [
   {
     id: 5,
     Name: "Viracore",
+    category: "Web",
     skills: ["Tailwind Css", "Next JS", "JavaScript", "Responsive Design"],
     img: "/Project/viracore.png",
     description:

@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ProjectData } from "../Component/Data";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaGithub, FaExternalLinkAlt, FaArrowRight } from "react-icons/fa";
@@ -8,18 +9,12 @@ import { FaGithub, FaExternalLinkAlt, FaArrowRight } from "react-icons/fa";
 const ProjectsArchive = () => {
   const [filter, setFilter] = useState("All");
 
-  // Extract unique skills/categories for filtering
-  const categories = ["All", "Web", "Mobile", "API", "UI/UX"];
+  const categories = ["All", "Web", "Mobile"];
 
   const filteredProjects =
     filter === "All"
       ? ProjectData
-      : ProjectData.filter(
-          (proj) =>
-            proj.skills?.some((s) =>
-              s.toLowerCase().includes(filter.toLowerCase()),
-            ) || proj.description?.toLowerCase().includes(filter.toLowerCase()),
-        );
+      : ProjectData.filter((proj) => proj.category === filter);
 
   return (
     <div className="min-h-screen pt-32 pb-20 px-6 relative overflow-hidden">
@@ -78,12 +73,16 @@ const ProjectsArchive = () => {
                 transition={{ duration: 0.4 }}
                 className="glass rounded-3xl overflow-hidden group hover:border-primary/50 transition-all flex flex-col"
               >
-                {/* Project Image Placeholder/Overlay */}
+                {/* Project screenshot */}
                 <div className="h-48 bg-white/5 relative flex items-center justify-center overflow-hidden">
                   <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity" />
-                  <span className="text-6xl text-white/5 font-bold group-hover:scale-110 transition-transform duration-700">
-                    {item.Name.split(" ")[0]}
-                  </span>
+                  <Image
+                    src={item.img}
+                    alt={item.Name}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-contain group-hover:scale-105 transition-transform duration-700"
+                  />
                   <Link
                     href={`/projectdetails/${item.id}`}
                     className="absolute inset-0 z-10"
